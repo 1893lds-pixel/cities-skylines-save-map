@@ -88,6 +88,12 @@ There is **no universal `.cok` name writer**. A requested save write-back requir
 
 When the prefab registry is missing, an explicit map-only mode can recover geometry and broad component categories; that is not a recovered registry. Cross-save restoration requires matching 3D geometry, curve tangents, direction and references, never matching by nearby IDs alone. Distinguish render-only gaps, estimated map overlays and actual native repairs.
 
+## Other languages and HTML localization
+
+See [language-aware generation and copyable prompts](localization.md) for English, Japanese, German, French, Spanish, Korean and an any-language template. Set `ui_language`, `place_name_policy` and `documentation_language` separately. An English interface can preserve Chinese place names; the UI language does not dictate the city's naming culture.
+
+This is an agent-assisted translation workflow. The bundled template is Simplified Chinese; it does not ship pretranslated interfaces for every language or a runtime language selector. Render first, then translate static and dynamic interface messages and verify the final HTML. UI-only changes preserve the city data.
+
 ## Privacy and verification
 
 Only generic source, instructions, a data-free template and synthetic checks belong in this repository. Saves, exported city maps, account directories, credentials and naming history stay local unless the user explicitly requests that particular publication.

@@ -22,6 +22,7 @@ description: Diagnose Cities Skylines II saves, export offline city maps, and na
 - 游戏读档失败、资源索引、缺路、地铁断点、离线回写：读 [native-repair.md](native-repair.md)。不靠推测生成可运营连通性。
 - 地形水体、建筑轮廓、公共交通导航、驾驶回放与手机界面：读 [map-workflow.md](map-workflow.md)。
 - 可复制命令、安装和限制：中文 [README.md](README.md)，English [README_EN.md](README_EN.md)。
+- 其他语言玩家、英文界面或多语地名：读 [localization.md](localization.md)。分开确定 UI、专名和说明文档语言；先渲染再翻译静态及动态界面，保留路由内部键。默认模板为中文，不能把提示词适配宣称为已内置所有语言。
 
 ## Work products / 产物与工具
 

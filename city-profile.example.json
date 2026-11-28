@@ -3,7 +3,9 @@
   "setting": {
     "language": "zh-CN",
     "culture": "现代中国沿海城市；可替换为任意真实或架空设定",
-    "reference_cities": ["由玩家指定"],
+    "reference_cities": [
+      "由玩家指定"
+    ],
     "district_themes": {},
     "preserve_intentional_custom_names": true,
     "map_rotation_degrees_ccw": 0
@@ -33,7 +35,17 @@
     "local_kmh": 30,
     "highway_exit_no_uturn_or_left": true,
     "transit_access_radius_m": 5000,
-    "access_modes": ["walk", "bike", "taxi"],
+    "access_modes": [
+      "walk",
+      "bike",
+      "taxi"
+    ],
     "note": "示例估计政策，按玩家城市设定修改；不是从存档自动读取的官方限速。"
+  },
+  "output_language": {
+    "ui_language": "zh-CN",
+    "place_name_policy": "preserve",
+    "documentation_language": "zh-CN",
+    "note": "Agent-assisted localization after rendering; see localization.md. Not a built-in language switch."
   }
 }

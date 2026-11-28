@@ -111,6 +111,12 @@ python -B -X utf8 self_check.py
 
 检查最近道路不是道路中心、同路设施命名唯一、保留自定义地标、计划快照匹配、道路覆盖与非命名字段不变。真实地图还需浏览器检查标签、搜索、站序和代表性导航。
 
+## 其他语言玩家与 HTML 界面语言
+
+可直接复制 [多语言提示词与翻译流程](localization.md) 中的英文、日文、德文、法文、西班牙文、韩文或通用提示词。分别指定 `ui_language`、`place_name_policy` 和 `documentation_language`：例如英文界面配中文地名，或日文界面配架空城市名称。
+
+这是由 AI 按提示词完成并检查的本地化工作流。内置模板仍为简体中文，没有预装所有语言，也没有运行时语言切换按钮。先生成地图，再翻译界面与导航消息；只改界面时城市数据保持一致。
+
 ## English summary
 
 An agent skill for naming entire fictional or real-inspired Cities Skylines II cities and producing standalone offline HTML maps. Paired highway carriageways share one route identity; stations follow nearby streets; schools use verified education levels; default parks and civic facilities use unique `Road·Unit` names. Includes read-only save tooling, explicit naming-plan application and a data-free map template. Native save repair/write-back is version-specific, not a universal one-click feature. See [README_EN.md](README_EN.md) for full English instructions.

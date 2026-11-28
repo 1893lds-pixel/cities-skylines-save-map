@@ -1,0 +1,39 @@
+{
+  "city": "示例城市 / Example City",
+  "setting": {
+    "language": "zh-CN",
+    "culture": "现代中国沿海城市；可替换为任意真实或架空设定",
+    "reference_cities": ["由玩家指定"],
+    "district_themes": {},
+    "preserve_intentional_custom_names": true,
+    "map_rotation_degrees_ccw": 0
+  },
+  "highways": {
+    "national_prefix": "G",
+    "regional_prefix": "S",
+    "known_corridors": [],
+    "same_name_for_both_directions": true,
+    "bridges_are_landmarks_within_corridors": true
+  },
+  "facilities": {
+    "format": "{road}·{unit}",
+    "unique_names": true,
+    "preserve_landmarks": true,
+    "nearest_road_policy": "all-roads"
+  },
+  "schools": {
+    "primary": "{district}第{number_cn}小学",
+    "secondary": "{district}第{number_cn}中学",
+    "preserve_tertiary_education_type": true
+  },
+  "map_navigation_example": {
+    "expressway_kmh": 80,
+    "highway_kmh": 120,
+    "arterial_kmh": 60,
+    "local_kmh": 30,
+    "highway_exit_no_uturn_or_left": true,
+    "transit_access_radius_m": 5000,
+    "access_modes": ["walk", "bike", "taxi"],
+    "note": "示例估计政策，按玩家城市设定修改；不是从存档自动读取的官方限速。"
+  }
+}

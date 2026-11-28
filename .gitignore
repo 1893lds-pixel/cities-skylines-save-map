@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+vendor/
+work/
+output/
+*.cok
+*.cid
+*.dll
+*.pyd
+*.zip
+map-data.json
+*-report.json
+.env*
+!.env.example
